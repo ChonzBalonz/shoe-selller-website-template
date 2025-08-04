@@ -1,0 +1,614 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Arrivals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="container mx-auto flex items-center justify-between p-4">
+            <a href="index.html" class="flex-shrink-0">
+                <img src="https://placehold.co/120x30/000000/FFFFFF?text=FootLocker" alt="Foot Locker Logo" width="120" height="30">
+            </a>
+
+            <!-- Desktop Search -->
+            <div class="hidden md:flex flex-grow px-4">
+                <div class="relative w-full max-w-lg">
+                    <input 
+                        type="text" 
+                        placeholder="Search for shoes, brands, styles..." 
+                        class="w-full bg-gray-100 text-gray-900 px-4 py-2 rounded-full focus:outline-none focus:shadow-outline text-sm"
+                    >
+                    <div class="absolute inset-y-0 right-0 flex items-center pr-3">
+                        <button class="text-gray-500 hover:text-gray-700">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-4 flex-shrink-0">
+                <div class="relative">
+                    <button class="text-gray-900 text-sm focus:outline-none flex items-center">
+                        Find a Store
+                        <i class="fas fa-chevron-down ml-1"></i>
+                    </button>
+                </div>
+                <a href="#" class="text-gray-900 text-sm hover:underline">
+                    <i class="fas fa-user mr-1"></i>
+                    Sign In | Join FLX
+                </a>
+                <a href="#" class="text-gray-900 hover:underline relative">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:block container mx-auto py-2">
+            <ul class="flex justify-around text-gray-900 text-sm">
+                <li><a href="mens_shoes.html" class="hover:underline">Men's</a></li>
+                <li><a href="womens_shoes.html" class="hover:underline">Women's</a></li>
+                <li><a href="kids_shoes.html" class="hover:underline">Kids'</a></li>
+                <li><a href="new_arrivals.html" class="hover:underline font-semibold">New Arrivals</a></li>
+                <li><a href="#" class="hover:underline">Releases</a></li>
+                <li><a href="#" class="hover:underline">Brands</a></li>
+                <li><a href="sale.html" class="hover:underline">Sale</a></li>
+                <li><a href="#" class="hover:underline">Back To School</a></li>
+                <li><a href="#" class="text-pink-500 hover:underline">FLX Rewards</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="bg-white">
+        <!-- Breadcrumb -->
+        <div class="container mx-auto px-4 py-2">
+            <nav class="text-sm text-gray-600">
+                <ol class="flex items-center space-x-2">
+                    <li><a href="index.html" class="hover:underline">Home</a></li>
+                    <li><i class="fas fa-chevron-right text-xs"></i></li>
+                    <li>New Arrivals</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Page Header -->
+        <div class="container mx-auto px-4 py-6">
+            <h1 class="text-3xl font-bold text-gray-900 mb-2">New Arrivals</h1>
+            <p class="text-gray-600">Discover the latest releases from all your favorite brands</p>
+        </div>
+
+        <div class="container mx-auto px-4 pb-8">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                <!-- Filters Sidebar -->
+                <div class="lg:col-span-1">
+                    <div class="sticky top-24">
+                        <h2 class="text-lg font-semibold mb-4">Filters</h2>
+                        
+                        <!-- Category Filters -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Category</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Shoes</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Tops and T-Shirts</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Shorts</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Hoodies and Pullovers</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Jackets & Vests</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Pants and Tights</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Socks</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Accessories and Equipment</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Sale & Offers -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Sale & Offers</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Back to School Sale</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Gender -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Gender</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="radio" name="gender" class="mr-2">
+                                    <span class="text-sm">Men</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="gender" class="mr-2">
+                                    <span class="text-sm">Women</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="gender" class="mr-2">
+                                    <span class="text-sm">Unisex</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Kids -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Kids</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="radio" name="kids" class="mr-2">
+                                    <span class="text-sm">Boys</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="kids" class="mr-2">
+                                    <span class="text-sm">Girls</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Kids Age -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Kids Age</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="radio" name="kidsAge" class="mr-2">
+                                    <span class="text-sm">Babies & Toddlers (0-3 yrs)</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="kidsAge" class="mr-2">
+                                    <span class="text-sm">Little Kids (3-7 yrs)</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="radio" name="kidsAge" class="mr-2">
+                                    <span class="text-sm">Big Kids (7-15 yrs)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Color -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Color</h3>
+                            <div class="grid grid-cols-2 gap-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Black</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Blue</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Brown</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Green</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Grey</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Multi-Color</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Orange</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Pink</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Purple</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Red</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">White</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Yellow</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Shop by Price -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Shop by Price</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">$0 - $25</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">$25 - $50</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">$50 - $100</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">$100 - $150</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Over $150</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Brand -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Brand</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2" checked>
+                                    <span class="text-sm">Nike Sportswear</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2" checked>
+                                    <span class="text-sm">Jordan</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Nike By You</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Converse</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">NikeLab</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">ACG</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Nike Pro</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Sports -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Sports</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Lifestyle</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Running</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Training & Gym</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Basketball</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Football</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Baseball</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Golf</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Skateboarding</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Dance</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Best For -->
+                        <div class="mb-6">
+                            <h3 class="text-sm font-semibold mb-3">Best For</h3>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Wet Weather Conditions</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2">
+                                    <span class="text-sm">Dry Weather Conditions</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="lg:col-span-3">
+                    <!-- Sort Options -->
+                    <div class="flex justify-between items-center mb-6">
+                        <p class="text-sm text-gray-600">Showing 32 results</p>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-600">Sort by:</span>
+                            <select class="text-sm border border-gray-300 rounded px-3 py-1">
+                                <option>Featured</option>
+                                <option>Newest</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        
+                        <!-- Product 1 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+T-Shirt" alt="Jordan Men's Oversized Reissue T-Shirt" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Jordan</h3>
+                                <p class="text-xs text-gray-600">Men's Oversized Reissue T-Shirt</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$45</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+Flight+Chicago" alt="Jordan Flight Chicago Men's Corduroy Pants" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Jordan Flight Chicago</h3>
+                                <p class="text-xs text-gray-600">Men's Corduroy Pants</p>
+                                <p class="text-xs text-gray-600">2 Colors</p>
+                                <p class="font-semibold">$130</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+1+Retro" alt="Air Jordan 1 Retro High OG Black and Muslin" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Air Jordan 1 Retro High OG "Black and Muslin"</h3>
+                                <p class="text-xs text-gray-600">Men's Shoes</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$185</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+1+Shattered" alt="Air Jordan 1 Retro High OG Shattered Backboard" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-blue-500 text-white text-xs px-2 py-1 rounded">Coming Soon</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Air Jordan 1 Retro High OG "Shattered Backboard"</h3>
+                                <p class="text-xs text-gray-600">Men's Shoes</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$185</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+1+Kids" alt="Air Jordan 1 High OG Big Kids' Shoes" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Air Jordan 1 High OG "Black and Muslin"</h3>
+                                <p class="text-xs text-gray-600">Big Kids' Shoes</p>
+                                <p class="text-xs text-gray-600">2 Colors</p>
+                                <p class="font-semibold">$140</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+4+Retro" alt="Air Jordan 4 Retro Rare Air" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Air Jordan 4 Retro "Rare Air"</h3>
+                                <p class="text-xs text-gray-600">Men's Shoes</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$220</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+4+Kids" alt="Air Jordan 4 Retro Big Kids' Shoes" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Air Jordan 4 Retro "Rare Air"</h3>
+                                <p class="text-xs text-gray-600">Big Kids' Shoes</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$160</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+4+Baby" alt="Jordan 4 Retro Baby/Toddler Shoes" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Jordan 4 Retro "Rare Air"</h3>
+                                <p class="text-xs text-gray-600">Baby/Toddler Shoes</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$85</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 9 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+Flight+Fleece" alt="Jordan Flight Fleece Women's Top" class="w-full h-80 object-cover">
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Jordan Flight Fleece</h3>
+                                <p class="text-xs text-gray-600">Women's Oversized Short-Sleeve French Terry Top</p>
+                                <p class="text-xs text-gray-600">3 Colors</p>
+                                <p class="font-semibold">$85</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 10 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+Flight+Shorts" alt="Jordan Flight Fleece Women's Shorts" class="w-full h-80 object-cover">
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Jordan Flight Fleece</h3>
+                                <p class="text-xs text-gray-600">Women's French Terry Big Shorts</p>
+                                <p class="text-xs text-gray-600">2 Colors</p>
+                                <p class="font-semibold">$72</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 11 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+Mule" alt="Air Jordan Mule Women's Shoes" class="w-full h-80 object-cover">
+                                <div class="absolute top-2 left-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Just In</div>
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Air Jordan Mule</h3>
+                                <p class="text-xs text-gray-600">Women's Shoes</p>
+                                <p class="text-xs text-gray-600">2 Colors</p>
+                                <p class="font-semibold">$145</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 12 -->
+                        <div class="group">
+                            <div class="relative mb-3">
+                                <img src="https://placehold.co/400x400/000000/FFFFFF?text=Jordan+Spizike" alt="Jordan Spizike Low SE Men's Shoes" class="w-full h-80 object-cover">
+                                <button class="absolute top-2 right-2 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <i class="fas fa-heart text-gray-600"></i>
+                                </button>
+                            </div>
+                            <div class="space-y-1">
+                                <h3 class="font-semibold text-sm">Jordan Spizike Low SE</h3>
+                                <p class="text-xs text-gray-600">Men's Shoes</p>
+                                <p class="text-xs text-gray-600">1 Color</p>
+                                <p class="font-semibold">$165</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Load More Button -->
+                    <div class="text-center mt-8">
+                        <button class="bg-black text-white px-8 py-3 rounded-full hover:bg-gray-800 transition-colors">
+                            Load More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html> 
